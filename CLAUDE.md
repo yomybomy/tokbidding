@@ -22,7 +22,7 @@
 
 ### 2026-12-14 기준서 반영으로 바뀐 것
 - 오프닝: 1·2번째 자리 12+만(좋은 11점·Rule of 20도 패스), 3번째 10–11 허용(하한 규칙 미확정), 4번째 HCP+♠ 15+. 내 핸드로 찾기에 자리 선택이 있다.
-- SAYC 1M–1NT **6–9** (협의 001, 예전 6–10 결정을 대체). 마이너 뒤 3NT 13+.
+- SAYC 1M–1NT **6–9** (협의 001, 2026-12-14 사용자 확정. 예전 6–10 결정을 대체하니 아래 2026-12-01 기록의 6–10은 쓰지 않는다). 마이너 뒤 3NT 13+.
 - 레이즈: 단순 6–10, Bergen 3♣ 7–9 · 3♦ 10–11 · 3M 3–6 · 4M 4–9, Jacoby 2NT 12+, Splinter 11–14 HCP(오프너 18+), Drury 10–11 F1(Reverse Drury 채택).
 - 일방향 NMF(11+)와 TSF(13+)는 기본. Ingberman·Wolff·BART·Gazzilli·Transfer Walsh는 확장 학습.
 - 1NT: Texas·Super Accept·Garbage/Crawling·마이너 Transfer·Puppet/Muppet은 미채택. 상대 X는 Systems On, 2레벨 개입은 Systems Off(X = 카드 쇼잉 8+). Lebensohl류는 미채택.
