@@ -16,31 +16,28 @@
 - `sys: { sayc: {...}, gf: {...} }` 은 시스템별로 바뀌는 부분만 덮어써요.
 
 ## 기준 (사용자 학습지가 정답)
-- 점수·장수 기준은 Canva에서 제목이 **[윤윤]** 으로 시작하는 학습지를 따른다. 학습지끼리 다르면 사용자에게 물어서 정한다.
-- 기본 시스템 SAYC, 2/1 GF 전환 제공.
-- 1NT 오픈 15–17. 2NT 20–21. 2♣ 후 2NT 22–23, 3NT 오픈 24–25, 2♣ 후 3NT 26–27, 2♣ 후 4NT 28+.
-- 2/1 GF **12+**, 1NT 포싱 6–11, 2/1 뒤 3장 리밋 10–11, 패스트 어라이벌 12–14.
-- SAYC 1M–1NT 6–10 (2026-12-01 확정, 학습지 중 6–9로 적힌 곳은 6–10으로 고칠 것), 마이너 뒤 1NT 6–10 / 2NT 11–12 초대 / 3NT 13–15.
-- 15–17 밸런스 + 5장 메이저 → 1NT.
-- 단순 레이즈 6–9 (support points), Bergen 7–9 / 10–12, Splinter 13–16, Drury 10+ support points.
-- Weak Two 5–10, Preempt 4–9, Strong 2♣ 언밸런스 21+.
-- 4SF = 게임 포싱(양 시스템). Reverse 뒤 응답자 자기 수트 반복 NF. Ingberman = 학습지 기준 자연형(2NT와 네 번째 수트 중 낮은 쪽이 약함 6–7, F1, 오프너 3♣ 의무 없음). 고정 2NT→3♣ 릴레이(5–7)는 Lebensohl형 선택 약속. (2026-11-30 확정)
-- Inverted Minor는 SAYC·2/1 모두 선택 약속(2/1의 기본 아님). 2/1에서 1♦–2♣는 GF.
-- NMF는 약속했을 때만, 약속 없으면 실제 수트 NF. 2/1에서도 점프 시프트 기본은 Strong.
-- Transfer Walsh: 3–4장은 1레벨 수락, 2♥ = 17–19 Superaccept. Landy 5–4 이상. Cappelletti 2NT = 두 마이너.
-- Michaels · 언유주얼 2NT: 6–10 또는 17+, 11–16은 일반 오버콜로 시작.
-- 1NT 오버콜 15–17, 2레벨 오버콜 10–16.
-- 수비 쪽 (2026-11-24 결정, 경쟁 학습지 10개 비교):
-  - 테이크아웃 X 12–17, 강한 X 18+
-  - 오버콜 뒤 단순 레이즈 7–10, 어드밴서 2NT 12–14 / 3NT 15+, 어드밴서 점프 시프트 15+
-  - 오버콜러 강도 8–12 / 13–14 / 15–16
-  - 샌드위치: 패스 안 한 손 1NT 16–18, 패스한 손 1NT 두 수트 6–10
-  - 밸런싱 1NT 12–15, 점프 2NT 18–19
-  - BROMAD는 One-under, 더블 뒤 트랜스퍼 응답과 둘 중 하나만
-  - Jordan 2NT 4장 이상, 서포트 더블은 2♠까지
-  - 오버콜 뒤 응답자 새 수트는 포싱 기본(NFB는 선택 심화)
-  - 위크 투·Preempt·레이즈 뒤 밸런싱 수비는 학습지가 없어 표준 숫자 + 약속 확인 표시
-- 경쟁 학습지: 오버콜 통합 01 `DAHbN_J10sE` · 02 `DAHbNj5QYQs` · 03 `DAHad__Mmyo` · 수트 오버콜 뒤 비딩 `DAHWiD32e14` · Cue-bid 지지형 `DAHU3bt_Pe4` · 4차시 Overcaller·Advancer Rebid `DAHbtdTEotA` · Takeout Double·Responsive `DAHbJkd-Z00` · Redouble·상대 X 뒤 `DAHbr0ip9gw` · Negative·Reopening·Support `DAHbr68R0ps` · 상대 1NT 방어 `DAHawcz2QDQ`
+- **가장 먼저 따르는 문서: Canva `[윤윤] 비딩 확정 이론 기준서 v1.0` (`DAHdf1eB7sc`, 2026.12.11, 협의 001~119).** 그다음이 [윤윤] 학습지, 그다음이 아래 예전 결정. 서로 다르면 기준서를 따른다.
+- 학습지끼리 다르고 기준서에도 없으면 사용자에게 물어서 정한다. 기준서가 "미확정"이라 한 수치는 지어내지 않는다.
+- 기본 시스템 SAYC(기반 수정 시스템), 2/1 GF 전환 제공. "기본 미채택" 컨벤션도 카드는 남기고 `when`에 선택 약속이라고 적는다.
+
+### 2026-12-14 기준서 반영으로 바뀐 것
+- 오프닝: 1·2번째 자리 12+만(좋은 11점·Rule of 20도 패스), 3번째 10–11 허용(하한 규칙 미확정), 4번째 HCP+♠ 15+. 내 핸드로 찾기에 자리 선택이 있다.
+- SAYC 1M–1NT **6–9** (협의 001, 예전 6–10 결정을 대체). 마이너 뒤 3NT 13+.
+- 레이즈: 단순 6–10, Bergen 3♣ 7–9 · 3♦ 10–11 · 3M 3–6 · 4M 4–9, Jacoby 2NT 12+, Splinter 11–14 HCP(오프너 18+), Drury 10–11 F1(Reverse Drury 채택).
+- 일방향 NMF(11+)와 TSF(13+)는 기본. Ingberman·Wolff·BART·Gazzilli·Transfer Walsh는 확장 학습.
+- 1NT: Texas·Super Accept·Garbage/Crawling·마이너 Transfer·Puppet/Muppet은 미채택. 상대 X는 Systems On, 2레벨 개입은 Systems Off(X = 카드 쇼잉 8+). Lebensohl류는 미채택.
+- 슬램: 메이저·마이너 모두 RKCB 1430(4NT), NT 오픈 뒤 4♣ Gerber는 기본, Minorwood·Kickback·Exclusion 미채택. 2NT 뒤 4NT는 12.
+- 오버콜: 1레벨 8–16(5장), 2레벨 10–16(좋은 6장), 약한 점프 6–9, 단순 레이즈 7–10, 큐비드 11+, 어드밴서 1NT 8–10 / 2NT 11–12 / 3NT 13+, 점프 새 수트 12+ F1.
+- Takeout X: 싱글톤 11+ / 더블톤 12+ / 3장 14+, 강한 X 17+(NT형 18+). 네거티브 X 6+/8+/10+(3♠까지). 밸런싱 X 9+, 직접 2NT 18–20.
+
+### 그대로인 것
+- 1NT 오픈 15–17. 2NT 20–21. 3NT 오픈 24–25. 2♣ 후 2NT 22–23, 3NT 26–27, 4NT 28+.
+- Weak Two 5–10, Preempt 4–9, Strong 2♣ 균형 22+ / 비균형 21+.
+- Reverse 16+, 오프너 점프 시프트 18+(좋은 17).
+- 2/1 GF 12+, 1NT 포싱 6–11.
+- Michaels · 언유주얼 2NT 6–10 또는 17+ (선택 약속, 학습지 기준).
+- 오버콜러 강도 8–12 / 13–14 / 15–16, 샌드위치 1NT 16–18(패스한 손은 두 수트 6–10), 서포트 더블 2♠까지.
+- 경쟁 학습지: 오버콜 통합 01 `DAHdBXUFwDg` · 02 `DAHbNj5QYQs` · 03 `DAHad__Mmyo` · 수트 오버콜 뒤 비딩 `DAHWiD32e14` · Cue-bid 지지형 `DAHU3bt_Pe4` · 4차시 Overcaller·Advancer Rebid `DAHbtdTEotA` · Takeout Double·Responsive `DAHbJkd-Z00` · Redouble·상대 X 뒤 `DAHbr0ip9gw` · Negative·Reopening·Support `DAHbr68R0ps` · 상대 1NT 방어 `DAHawcz2QDQ`
 
 ## 용어·표현 원칙
 - "경매"가 아니라 **"비딩"**.
@@ -78,7 +75,7 @@
 
 ### 2026-12-01 오후 재비교와 결정
 - 사용자 결정: 1M–1NT 6–10 확정 · 마이너 뒤 3NT 13–15 유지 · Minorwood·Non-Leaping Michaels 표준 정의 유지하고 학습지 정의를 추가 · 위크 투 뒤 일반 오버콜 12+ · 2레벨 오버콜 뒤 3레벨 새 수트 12+ 좋은 6장 NF · 어드밴서 새 수트(상대 XX 뒤) 4장 이상 · 2/1 카드에 SAYC 쪽 행 추가 · 1♦–3♣ 초대 미추가.
-- **보류: 믹스드 레이즈(`mixed`)** — 사용자가 나중에 정한다. 학습지 변경점(7–9 F1, Preempt 점프 0–5 / Vul 3–6, 상대 레이즈 뒤 큐비드 10+, 오버콜러 리비드 8–13 3M · 16+ 4M, 응답자 3M-1)은 반영 전.
+- 믹스드 레이즈(`mixed`) 보류는 2026-12-14에 풀었다(학습지 기준, 선택 약속).
 - 변경된 학습지 16개를 다시 비교해 카드 약 30장 보강, 새 카드 reeval · scoring · impmp · oc3resp. NMF 응답자 11+ 확정.
 - 학습지 쪽에서 고칠 곳: 1M–1NT 6–9로 적힌 쪽은 6–10으로, 마이너 뒤 3NT 13+ 표기는 13–15로.
 
