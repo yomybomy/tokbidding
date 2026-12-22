@@ -41,7 +41,7 @@
 - 2026-12-23 사용자 결정(tok-v16, 추천대로): 1NT 리비드 뒤 응답자 2♠은 6장 이상 유지(5장이면 1NT 패스) · Michaels·Unusual은 카드 6–10 / 17+ 유지, 학습지 예 6–11 / 16+는 `when`에 주석 · 오버콜 뒤 응답자 단순 레이즈 6–9로 통일(negx 카드 7–10→6–9; 어드밴서 단순 레이즈 7–10은 별개). Negative Double 학습지(`DAHd_jkuccc` p7)의 7–10은 학습지 쪽에서 고칠 곳.
 - 학습지끼리 충돌해서 사용자에게 물어야 하는 항목은 지금 없음.
 - 빠진 행 넣기(2026-12-23 사용자 승인, tok-v17·v18): 15묶음 보고서 중 위크 투·강한 2♣(2c·weak2·ogust·secneg·vsweak2), Puppet·Muppet·2NT, Takeout X 뒤(toxrebid·toxint), redbl·sos, negx·negx2 쪽은 넣었다. 기준서가 미확정이라 일부러 안 넣은 것: 2♣ 뒤 3NT·4NT 응답 점수표(사용자 확인 필요), vspre의 어드밴서 점수 경계(0–7/8–11 vs 기준서 0–8/9–11).
-- 아직 안 넣은 묶음: raises, raises-misc, rebids, reverse-js, leb-nmf, overcall-12, overcall-3-1ntdef, comp-leb, sys-nt-special, sayc-preempt-1nt, ext-eval. 보고서(`scratchpad/recheck-*.md`)는 세션 임시 폴더라 사라질 수 있으니 필요하면 다시 비교한다.
+- 나머지 11묶음도 넣었다(2026-12-23, tok-v19): raises, raises-misc, rebids, reverse-js, leb-nmf, overcall-12, overcall-3-1ntdef, comp-leb, sys-nt-special, sayc-preempt-1nt, ext-eval. 일부러 안 넣은 것: Reverse 뒤 약한 손 네 방식 비교(첫 수트 복귀·3♣ 릴레이) · 오프너 점프 시프트 뒤 4번째 수트 질문표 · Kokish 응답 구조(학습지 문장이 모호) · Pestaina 3♣* 수락 경로(표 해석 확인 필요) · 마이너 슬램 시도 Splinter 줄 · Todd 2m* 체계 · Cohen 3♦* · 어드밴서 새 수트 뒤 오버콜러 8행 표(점수 해석 확인 필요) · 2/1 NT 응답 뒤 오프너 2♠ 예외 · Brozel/Woolsey는 학습지에 없는 참고 카드라 둘지 사용자 결정. 보고서(`scratchpad/recheck-*.md`)는 세션 임시 폴더라 사라질 수 있으니 필요하면 다시 비교한다.
 
 ### 그대로인 것
 - 1NT 오픈 15–17. 2NT 20–21. 3NT 오픈 24–25. 2♣ 후 2NT 22–23, 3NT 26–27, 4NT 28+.
